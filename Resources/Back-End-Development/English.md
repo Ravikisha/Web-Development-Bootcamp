@@ -42,6 +42,7 @@ docs & starter projects.
 - [Docker](https://www.docker.com/)
 - [Droplet](https://droplet.io/)
 - [Postman](https://www.postman.com/)
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local inspection of saved AI API responses and SSE errors without sending API requests.
 - [Testim](https://www.testim.io/)
 
 ---
