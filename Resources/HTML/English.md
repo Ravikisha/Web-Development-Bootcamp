@@ -28,6 +28,7 @@
 #### Articles
 - [HTML Tags](https://www.w3schools.com/html/html_elements.asp)
 - [HTML Attributes](https://www.w3schools.com/html/html_attributes.asp)
+- [SpokesX Video SEO Schema & HTML5 Video Generator](https://www.spokesx.com/tools/video-seo-schema-generator) - Free browser-local generator and validator for Core Web Vitals-safe HTML5 `<video preload="metadata">` embeds, Schema.org `VideoObject` JSON-LD, `Clip` Key Moments, and Video Sitemap XML.
 
 #### Videos
 - [5+ Must Know HTML Tags That Almost Nobody Knows - Web Dev Simplified](https://youtu.be/iX_QyjdctsQ?si=Fw9AcC6te2Jvenli)
